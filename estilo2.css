@@ -1,0 +1,243 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-image: url("comic.jpg");
+    background-size: auto;
+    background-repeat: repeat;
+    background-position: top left;
+    flex-direction: column;
+}
+
+.cenario-container {
+    position: relative;
+    width: 95%;          
+    max-width: 800px;    
+    height: 500px; 
+    background-size: cover;
+    background-position: center;
+    display: block;       
+    border: 6px solid rgb(249, 222, 38);
+    background-image: url("cenario.gif");
+}
+
+.imagem-fundo {
+    width: 100%;  
+    height: auto; 
+    display: block;
+}
+
+
+
+
+/* Moto */
+.moto-container {
+    position: absolute;
+    top: 20%;
+    left: 15%;
+    width: 70%; 
+    height: 70%;
+    background-image: none;
+    background-color: transparent;
+    border: none;
+}
+
+.moto-animacao {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    animation-duration: 0.5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: step-end;
+}
+/* Lógica de animação: alternância de opacidade */
+@keyframes alternarFrame1 {
+    0%, 49.99% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+}
+@keyframes alternarFrame2 {
+    0%, 49.99% { opacity: 0; }
+    50%, 100% { opacity: 1; }
+}
+.frame-1 {
+    animation-name: alternarFrame1;
+}
+.frame-2 {
+    animation-name: alternarFrame2;
+}
+
+
+
+/* Noite */
+.noite-container {
+    position: absolute;
+    top: 0%;
+    left: -2.5%;
+    width: 105%; 
+    height: 105%;
+    background-image: none;
+    background-color: transparent;
+    border: none;
+}
+.noite-animacao {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    animation-duration: 0.8s;
+    animation-iteration-count: infinite;
+    animation-timing-function: step-end;
+}
+@keyframes alternarFrame1 {
+    0%, 49.99% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+}
+@keyframes alternarFrame2 {
+    0%, 49.99% { opacity: 0; }
+    50%, 100% { opacity: 1; }
+}
+.frame-1 {
+    animation-name: alternarFrame1;
+}
+.frame-2 {
+    animation-name: alternarFrame2;
+}
+
+
+
+.explosao-container {
+    position: absolute;
+    top: 17%;
+    left: -5%;
+    width: 60%;
+    height: 60%;
+    background-image: none;
+    background-color: transparent;
+    border: none;
+}
+.explosao-animacao {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: step-end;
+}
+@keyframes alternarFrame11 {
+    0%, 29.99% { opacity: 1; }
+    30%, 64.99% { opacity: 0; }
+    65%, 100% { opacity: 0; }
+}
+@keyframes alternarFrame22 {
+    0%, 29.99% { opacity: 0; }
+    30%, 64.99% { opacity: 1; }
+    65%, 100% { opacity: 0; }
+}
+@keyframes alternarFrame33 {
+    0%, 29.99% { opacity: 0; }
+    30%, 64.99% { opacity: 0; }
+    65%, 100% { opacity: 1; }
+}
+.frame-11 {
+    animation-name: alternarFrame11;
+}
+.frame-22 {
+    animation-name: alternarFrame22;
+}
+.frame-33 {
+    animation-name: alternarFrame33;
+}
+
+
+/* Cidade */
+.cidade-container {
+    position: absolute;
+    top: -34%;
+    left: 0%;
+    width: 100%; 
+    height: 100%;
+    background-image: none;
+    background-color: transparent;
+    border: none;
+}
+.imagem-cidade {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+
+.player {
+    width: 810px;
+    height: 45px;
+    background-color: rgb(249, 222, 38);
+}
+
+.player::-webkit-media-controls-panel {
+    background-color: #f9de26;
+}
+
+
+.painel1 {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%; 
+    height: 36%;
+    background-image: url('painel1.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-repeat: no-repeat;
+    border: none;
+    opacity: 0;
+}
+.painel1:hover {
+    opacity: 1;
+}
+
+.painel2 {
+    position: absolute;
+    top: 31.5%;
+    left: 0%;
+    width:100%; 
+    height: 36%;
+    background-image: url('painel2.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-repeat: no-repeat;
+    border: none;
+    opacity: 0;
+}
+.painel2:hover {
+    opacity: 1;
+}
+
+.painel3 {
+    position: absolute;
+    top: 65%;
+    left: 0%;
+    width: 100%; 
+    height: 36%;
+    background-image: url('painel3.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-repeat: no-repeat;
+    border: none;
+    opacity: 0;
+}
+.painel3:hover {
+    opacity: 1;
+}
